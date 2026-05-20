@@ -70,7 +70,7 @@ Para ejecutar este proyecto en una máquina local, sigue estos pasos.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone git@github.com:Aron-Sanz11/prueba_tecnica_HP.git
+git clone https://github.com/Aron-Sanz11/prueba_tecnica_HP.git
 
 ### 2. Entrar a la carpeta del proyecto
 
