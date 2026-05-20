@@ -70,4 +70,22 @@ Para ejecutar este proyecto en una máquina local, sigue estos pasos.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone git@github.com:Aron-Sanz11/prueba_tecnica_HP.git
+
+### 2. Entrar a la carpeta del proyecto
+
+cd prueba_tecnica_HP
+
+### 3. Instalar dependencias
+
+npm install
+
+### 4. Ejecutar el servidor de desarrollo
+
+npm run dev
+
+```
+### Después de ejecutar el comando, Vite mostrará una URL local parecida a esta:
+
+```bash
+http://localhost:5173
